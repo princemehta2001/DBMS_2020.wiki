@@ -10,3 +10,23 @@ We have used C# and .Net(Visual Studio 2020) for GUI. For database we have used 
 4.Now downlaod the .rar file and extract it and then run application which you will find in extracted file.
 
 # These are the screenshots of our project.
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(109).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(110).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(111).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(112).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(113).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(114).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(115).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(116).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(117).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(119).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(120).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(121).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(122).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(123).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(124).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(125).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(126).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(127).png)
+![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(128).png)
+

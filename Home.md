@@ -2,7 +2,7 @@ Welcome to the DBMS_2020 wiki!
 
 We have used C# and .Net(Visual Studio 2020) for GUI. For database we have used Microsoft SQL Server Management Studio.
 
-# These are the steps for running our project.
+# These are the steps for installing and setup the environment to edit the project.
 
 1. For SQL server link is https://aka.ms/ssmsfullsetup
 2. For GUI first download Visual Studio and then you have to download .NET desktop development, Universal Windows Platform development from Visual Studio installer.
@@ -23,5 +23,5 @@ We have used C# and .Net(Visual Studio 2020) for GUI. For database we have used 
 ![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(124).png)
 ![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(125).png)
 
-## These are the photos of database
+## SSMS-database
 ![](https://github.com/princemehta2001/DBMS_2020/blob/master/Datbase%20photos/Screenshot%20(104).png)

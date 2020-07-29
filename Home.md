@@ -31,6 +31,3 @@ We have used C# and .Net(Visual Studio 2020) for GUI. For database we have used 
 ![](https://github.com/princemehta2001/DBMS_2020/blob/master/Photos/Screenshot%20(128).png)
 ## These are the photos of database
 ![](https://github.com/princemehta2001/DBMS_2020/blob/master/Datbase%20photos/Screenshot%20(104).png)
-![](https://github.com/princemehta2001/DBMS_2020/blob/master/Datbase%20photos/Screenshot%20(105).png)
-![](https://github.com/princemehta2001/DBMS_2020/blob/master/Datbase%20photos/Screenshot%20(106).png)
-![](https://github.com/princemehta2001/DBMS_2020/blob/master/Datbase%20photos/Screenshot%20(107).png)
